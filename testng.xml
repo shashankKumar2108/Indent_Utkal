@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="indent_RMH_Suite">
+  <test thread-count="1" name="Indent_Flows">
+    <classes>
+      <!-- Stage 1: Department Indent -->
+      <class name="tests.DepartmentIndentTest"/>
+      <!-- Stage 2: <class name="tests.PatientIndentTest"/> -->
+      <!-- Stage 3: <class name="tests.PatientConsumptionTest"/> -->
+    </classes>
+  </test>
+</suite>

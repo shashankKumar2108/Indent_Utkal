@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [indent_RMH_Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Indent_Flows(failed)">
+    <classes>
+      <class name="tests.DepartmentIndentTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="verifyDepartmentIndentEndToEndFlow" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- tests.DepartmentIndentTest -->
+    </classes>
+  </test> <!-- Indent_Flows(failed) -->
+</suite> <!-- Failed suite [indent_RMH_Suite] -->
